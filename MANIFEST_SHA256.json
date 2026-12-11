@@ -1,0 +1,107 @@
+{
+  "peildatum": "2026-12-10",
+  "pakket": "PUBLIEK_PAKKET_KAPOTTE_SCHAKELS_2026-12-10",
+  "bestanden": [
+    {
+      "bestand": "DASHBOARD_KAPOTTE_SCHAKELS_RECHTSSTELSEL_2026-12-10.html",
+      "bytes": 3891354,
+      "sha256": "1cb0b2a9a0c0f3fc6b3ceb193a7ffbf6feadce23f6880946772327462fa74455"
+    },
+    {
+      "bestand": "LEESMIJ_VERIFICATIE_EN_AI_PROMPT.md",
+      "bytes": 3958,
+      "sha256": "396f8eaf52c7bba0b5862e939356ebdc49051c3e19e26d120feb3fe23220cdaa"
+    },
+    {
+      "bestand": "RAPPORT_KAPOTTE_SCHAKELS_RECHTSSTELSEL_2026-12-10.md",
+      "bytes": 32057,
+      "sha256": "e220da7c45cbe489b3cc18ff0ea9990c15403dc30ab300f6289e47898d87d4e8"
+    },
+    {
+      "bestand": "RAPPORT_KAPOTTE_SCHAKELS_RECHTSSTELSEL_2026-12-10.pdf",
+      "bytes": 3852762,
+      "sha256": "194225263d13bee5548374de4344e886b0837847ff24cd64d5a60098fa2e2768"
+    },
+    {
+      "bestand": "README.md",
+      "bytes": 7600,
+      "sha256": "6f089f2e63282c823228e91b3f2dda756beefb1df16111076e0714a51f2eb0f4"
+    },
+    {
+      "bestand": "verificatie_data/00_ZELFTEST_25_ANKERS.csv",
+      "bytes": 12500,
+      "sha256": "4cfe0afc4f78e31ac7e25c61517a61df9f189ac32d7735ad4c79ca7539b6b2fc",
+      "rijen": 25
+    },
+    {
+      "bestand": "verificatie_data/00_ZELFTEST_25_ANKERS.md",
+      "bytes": 8972,
+      "sha256": "cb69798c4b156959a3b670b3650af21745a3886f92c2155cd0025b4620b345d5"
+    },
+    {
+      "bestand": "verificatie_data/01_LAAG1_RIJKSWETTEN_ZUIVER_2070.csv",
+      "bytes": 1524992,
+      "sha256": "2cfbca3a4305201622627cba73544b8a6550f960e9425508d5cb255533463ed6",
+      "rijen": 2070
+    },
+    {
+      "bestand": "verificatie_data/02_LAAG2_EU_CELEX_ZUIVER_609.csv",
+      "bytes": 449736,
+      "sha256": "e65d30939e870c63ef02812935c0cfb51d845842f32ecfbbc07347f71ff1c799",
+      "rijen": 609
+    },
+    {
+      "bestand": "verificatie_data/03_LAAG3_DECENTRAAL_GEBOREN_DOOD_914_EN_795.csv",
+      "bytes": 687602,
+      "sha256": "af632223fffa680c1c0d78b6f842bc60349abe0fc974534364b0113a46f3ee99",
+      "rijen": 1709
+    },
+    {
+      "bestand": "verificatie_data/04_LAAG3_OPGEHEVEN_GEMEENTEN_1569.csv",
+      "bytes": 511574,
+      "sha256": "97ed1ac09936ef098987d96f48d243dd55c63ae3d12bb7e378794c3845565d47",
+      "rijen": 1569
+    },
+    {
+      "bestand": "verificatie_data/05_LAAG4_5_RECHTSPRAAK_BOTSINGEN_17.csv",
+      "bytes": 11699,
+      "sha256": "21f06cc95cfc3d639c32d91fa70cb3a41ea57215a463a724589e42bbb9f97530",
+      "rijen": 17
+    },
+    {
+      "bestand": "verificatie_data/LEESMIJ_VERIFICATIE_EN_AI_PROMPT.md",
+      "bytes": 3958,
+      "sha256": "396f8eaf52c7bba0b5862e939356ebdc49051c3e19e26d120feb3fe23220cdaa"
+    },
+    {
+      "bestand": "visuals/01_keten_overzicht_5lagen.png",
+      "bytes": 537587,
+      "sha256": "0829f9b751c3cd7af880bb3da512d64ea813237470cc88a6a6ea9be61773baa4"
+    },
+    {
+      "bestand": "visuals/02_filtertrechter_ruw_naar_zuiver.png",
+      "bytes": 486507,
+      "sha256": "8fd1e60db53845d69af10fea880acac5ffcaee29def17f532305cebfe9fbaea4"
+    },
+    {
+      "bestand": "visuals/03_gemeenten_vng_decompositie.png",
+      "bytes": 535627,
+      "sha256": "74f7dfcd3b6c51367c0b73e7f83334f95bd9612b650fd07aedef95a0972a414c"
+    },
+    {
+      "bestand": "visuals/04_vervallen_artikelen_en_herkomst.png",
+      "bytes": 461333,
+      "sha256": "983c1efc27b5b7bbe26623aefdb689f6c40b27ab64f5fbcf4597e9c6c1d24ce3"
+    },
+    {
+      "bestand": "visuals/05_hop123_sneeuwbaleffect_en_vervalgolven.png",
+      "bytes": 380006,
+      "sha256": "c4ab1d54be5818e362f287a8caa47b91d980ae151ff87042b56805e12c755629"
+    },
+    {
+      "bestand": "visuals/06_rechtspraak_en_supranationaal.png",
+      "bytes": 440785,
+      "sha256": "9788aade20a168fb5970ae5f01b4b29c473faeb8ec3d9f8fe277997999424f51"
+    }
+  ]
+}
